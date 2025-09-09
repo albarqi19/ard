@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة غرب لإدارة حلقات القرآن الكريم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Slide Counter -->
+        <div class="slide-counter">
+            <span id="currentSlide">1</span> من <span id="totalSlides">14</span>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-container" id="slidesContainer">
+            
+            <!-- Slide 1: Welcome -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content welcome-slide">
+                    <div class="rotating-logo">
+                        <img src="تصميم بدون عنوان (25).png" alt="شعار المنصة" class="logo-image">
+                    </div>
+                    <div class="islamic-pattern"></div>
+                    <h1 class="main-title">منصة غرب</h1>
+                    <h2 class="subtitle">لإدارة حلقات القرآن الكريم</h2>
+                    <p class="welcome-text">منصة شاملة ومتطورة لإدارة الجمعيات الخيرية وحلقات تحفيظ القرآن الكريم</p>
+                </div>
+            </div>
+
+            <!-- Slide 2: Organizational Structure -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h2 class="slide-title">الهيكل التنظيمي الذكي</h2>
+                    <div class="structure-content">
+                        <div class="structure-title">
+                            <h3>نظام علائقي متكامل ومرن</h3>
+                            <p>هيكل منطقي يضمن إدارة فعالة لجميع المستويات</p>
+                        </div>
+                        <div class="hierarchy-chain">
+                            <div class="hierarchy-item">
+                                <div class="hierarchy-icon">🏢</div>
+                                <h4>الجمعية</h4>
+                                <p>الإدارة العليا</p>
+                            </div>
+                            <div class="hierarchy-arrow">←</div>
+                            <div class="hierarchy-item">
+                                <div class="hierarchy-icon">🌟</div>
+                                <h4>الفرع</h4>
+                                <p>الإدارة التشغيلية</p>
+                            </div>
+                            <div class="hierarchy-arrow">←</div>
+                            <div class="hierarchy-item">
+                                <div class="hierarchy-icon">🏫</div>
+                                <h4>المدرسة القرآنية</h4>
+                                <p>المساجد والدور</p>
+                            </div>
+                            <div class="hierarchy-arrow">←</div>
+                            <div class="hierarchy-item">
+                                <div class="hierarchy-icon">⭕</div>
+                                <h4>الحلقة</h4>
+                                <p>وحدة التعليم</p>
+                            </div>
+                            <div class="hierarchy-arrow">←</div>
+                            <div class="hierarchy-item">
+                                <div class="hierarchy-icon">👨‍🏫</div>
+                                <h4>المعلم</h4>
+                                <p>المنفذ المباشر</p>
+                            </div>
+                        </div>
+                        <div class="structure-benefits">
+                            <div class="benefit-item">
+                                <span class="benefit-icon">🎯</span>
+                                <span>تتبع دقيق للأداء</span>
+                            </div>
+                            <div class="benefit-item">
+                                <span class="benefit-icon">📊</span>
+                                <span>تقارير متدرجة</span>
+                            </div>
+                            <div class="benefit-item">
+                                <span class="benefit-icon">🔄</span>
+                                <span>مرونة في التوسع</span>
+                            </div>
+                            <div class="benefit-item">
+                                <span class="benefit-icon">⚡</span>
+                                <span>استجابة سريعة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Main Idea -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h2 class="slide-title">الفكرة الأساسية والهدف</h2>
+                    <div class="main-idea-content">
+                        <div class="idea-box">
+                            <div class="idea-icon">💡</div>
+                            <h3>الرؤية</h3>
+                            <p>توفير منصة شاملة لإدارة الجمعيات الخيرية وفروعها، وحلقات تحفيظ القرآن الكريم مع متابعة المعلمين والمشرفين والنظام التعليمي والتسويقي والمالي</p>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">7</div>
+                                <div class="stat-label">أنواع مستخدمين</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">ميزة ذكية</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">متجاوب</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: User Roles & Permissions -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h2 class="slide-title">نظام الأدوار والصلاحيات</h2>
+                    <div class="roles-content">
+                        <div class="roles-header">
+                            <h3>7 أنواع مستخدمين بصلاحيات مخصصة</h3>
+                            <p>مرونة في الدخول مع أمان متقدم</p>
+                        </div>
+                        <div class="roles-grid">
+                            <div class="role-card">
+                                <div class="role-icon">🏢</div>
+                                <h4>إدارة الجمعية</h4>
+                                <p>الإشراف العام والموافقات الاستراتيجية</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">🌟</div>
+                                <h4>إدارة الفرع</h4>
+                                <p>التشغيل والإدارة التنفيذية</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">👨‍💼</div>
+                                <h4>المشرف</h4>
+                                <p>متابعة الحلقات والمعلمين</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">👨‍🏫</div>
+                                <h4>المعلم</h4>
+                                <p>التدريس والتسميع والتقييم</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">👨‍🎓</div>
+                                <h4>الطالب</h4>
+                                <p>الحفظ والمراجعة ومتابعة التقدم</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">👨‍👩‍👧‍👦</div>
+                                <h4>ولي الأمر</h4>
+                                <p>متابعة الأبناء والتواصل</p>
+                            </div>
+                            <div class="role-card">
+                                <div class="role-icon">🤝</div>
+                                <h4>الداعم</h4>
+                                <p>تمويل الحلقات ومتابعة الأثر</p>
+                            </div>
+                        </div>
+                        <div class="system-features">
+                            <div class="role-card system-feature">
+                                <div class="role-icon">🔄</div>
+                                <h4>دخول متعدد</h4>
+                                <p>نفس الشخص يمكن أن يكون معلم وطالب ومشرف</p>
+                            </div>
+                            <div class="role-card system-feature">
+                                <div class="role-icon">🔐</div>
+                                <h4>لوحة تحكم منفصلة</h4>
+                                <p>إدارية متقدمة + منصة عامة سهلة</p>
+                            </div>
+                            <div class="role-card system-feature">
+                                <div class="role-icon">📱</div>
+                                <h4>كلمة مرور تلقائية</h4>
+                                <p>رسالة فورية عند التسجيل</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Services for Association -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h2 class="slide-title">خدمات الجمعية</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">🏢</div>
+                            <h4>إدارة الفروع</h4>
+                            <ul>
+                                <li>إدارة الفروع تعليمياً</li>
+                                <li>مشاهدة المساجد والدور النسائية</li>
+                                <li>الموافقة على فتح الحلقات</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">👥</div>
+                            <h4>إدارة الموظفين</h4>
+                            <ul>
+                                <li>الموافقة على إضافة المشرفين والمعلمين</li>
+                                <li>متابعة الرواتب والإضافات</li>
+                                <li>متابعة الحضور والغياب</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">📊</div>
+                            <h4>التقارير والإحصائيات</h4>
+                            <ul>
+                                <li>الاطلاع على تقارير شاملة</li>
+                                <li>الإحصائيات اليومية والشهرية</li>
+                                <li>إدارة التقويم الدراسي</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Advanced Financial System -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h2 class="slide-title">النظام المالي المتطور</h2>
+                    <div class="financial-content">
+                        <div class="financial-header">
+                            <h3>إدارة مالية ذكية ومتكاملة</h3>
+                            <p>أتمتة شاملة مع ذكاء اصطناعي للتنبؤ والتحليل</p>
+                        </div>
+                        <div class="financial-features">
+                            <div class="financial-section">
+                                <div class="section-icon">💰</div>
+                                <h4>الحساب التلقائي للرواتب</h4>
+                                <div class="feature-details">
+                                    <span class="detail-item">حساب آلي مرتبط بالحضور والغياب</span>
+                                    <span class="detail-item">تعديل تلقائي حسب الفصل الدراسي</span>
+                                    <span class="detail-item">حساب التأخير والإضافات</span>
+                                    <span class="detail-item">تقارير رواتب شاملة</span>
+                                </div>
+                            </div>
+                            <div class="financial-section">
+                                <div class="section-icon">📊</div>
+                                <h4>التنبؤ المالي الذكي</h4>
+                                <div class="feature-details">
+                                    <span class="detail-item">توقع الإيرادات والمصروفات</span>
+                                    <span class="detail-item">تحليل التدفقات النقدية</span>
+                                    <span class="detail-item">كشف الشذوذ المالي تلقائياً</span>
+                                    <span class="detail-item">اقتراح خطط التوفير</span>
+                                </div>
+                            </div>
+                            <div class="financial-section">
+                                <div class="section-icon">📋</div>
+                                <h4>نظام العهد المالية</h4>
+                                <div class="feature-details">
+                                    <span class="detail-item">من الطلب إلى الموافقة</span>
+                                    <span class="detail-item">متابعة الصرف والفواتير</span>
+                                    <span class="detail-item">تدقيق تلقائي للمطالبات</span>
+                                    <span class="detail-item">تقارير دورية مفصلة</span>
+                                </div>
+                            </div>
+                            <div class="financial-section">
+                                <div class="section-icon">🎯</div>
+                                <h4>تحليل التكلفة المسبق</h4>
+                                <div class="feature-details">
+                                    <span class="detail-item">حساب تكلفة الحلقات قبل إنشاءها</span>
+                                    <span class="detail-item">تحليل الجدوى الاقتصادية</span>
+                                    <span class="detail-item">تخصيص ميزانية سنوية ذكية</span>
+                                    <span class="detail-item">مقارنة الأداء المالي</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="financial-stats">
+                            <div class="stat-card">
+                                <div class="stat-icon">⚡</div>
+                                <div class="stat-value">95%</div>
+                                <div class="stat-label">دقة التنبؤ المالي</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">💡</div>
+                                <div class="stat-value">40%</div>
+                                <div class="stat-label">توفير في التكاليف</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">🔄</div>
+                                <div class="stat-value">100%</div>
+                                <div class="stat-label">أتمتة الحسابات</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Branch Services -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h2 class="slide-title">خدمات الفرع</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">📚</div>
+                            <h4>الإدارة التعليمية</h4>
+                            <ul>
+                                <li>متابعة فتح الحلقات</li>
+                                <li>إضافة المناهج وتخصيصها</li>
+                                <li>متابعة أداء المعلمين</li>
+                                <li>إضافة الطلاب والمعلمين</li>
+                                <li>متابعة الحضور والغياب</li>
+                                <li>إضافة المهام وربطها بالخطط</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">💰</div>
+                            <h4>النظام المالي</h4>
+                            <ul>
+                                <li>تنظيم مالي متكامل</li>
+                                <li>حساب آلي للرواتب</li>
+                                <li>نظام مالي للحلقات</li>
+                                <li>تخصيص ميزانية سنوية</li>
+                                <li>متابعة طلبات الإضافة والحوافز</li>
+                                <li>نظام العهد المالية</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">📈</div>
+                            <h4>التسويق والمهام</h4>
+                            <ul>
+                                <li>إدارة المهام والحملات</li>
+                                <li>متابعة وسائل التواصل</li>
+                                <li>تقارير مباشرة</li>
+                                <li>شاشات يومية وشهرية</li>
+                                <li>نشر الاعلانات ومتابعة أثرها</li>
+                                <li>إدارة المهام المالية</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Supervisor & Teacher Services -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h2 class="slide-title">خدمات المشرف والمعلم</h2>
+                    <div class="user-services">
+                        <div class="user-type">
+                            <div class="user-header">
+                                <div class="user-icon">👨‍💼</div>
+                                <h3>المشرف</h3>
+                            </div>
+                            <div class="service-items">
+                                <div class="service-item">📋 متابعة الحلقات وأدائها</div>
+                                <div class="service-item">📊 رفع التقارير الأسبوعية</div>
+                                <div class="service-item">🎯 متابعة إنجاز الطلاب</div>
+                                <div class="service-item">👨‍👩‍👧‍👦 التواصل مع أولياء الأمور</div>
+                                <div class="service-item">🏆 تقارير المكافآت والحوافز</div>
+                            </div>
+                        </div>
+                        <div class="user-type">
+                            <div class="user-header">
+                                <div class="user-icon">👨‍🏫</div>
+                                <h3>المعلم</h3>
+                            </div>
+                            <div class="service-items">
+                                <div class="service-item">📖 إدخال التحضير للطلاب</div>
+                                <div class="service-item">🎤 متابعة التسميع الدقيق</div>
+                                <div class="service-item">📱 الإرسال التلقائي للتقارير</div>
+                                <div class="service-item">💬 الرسائل مع أولياء الأمور</div>
+                                <div class="service-item">📈 تقارير الأداء الشخصي</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Student & Parent Services -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h2 class="slide-title">خدمات الطالب وولي الأمر والداعم</h2>
+                    <div class="stakeholder-services">
+                        <div class="stakeholder-card">
+                            <div class="stakeholder-icon">👨‍🎓</div>
+                            <h3>الطالب</h3>
+                            <ul class="stakeholder-list">
+                                <li>متابعة التسميع والمنهج</li>
+                                <li>تقارير الأداء والتقدم</li>
+                                <li>شهادات الاختبار والشكر</li>
+                                <li>رسائل خاصة وموجهة</li>
+                            </ul>
+                        </div>
+                        <div class="stakeholder-card">
+                            <div class="stakeholder-icon">👨‍👩‍👧‍👦</div>
+                            <h3>ولي الأمر</h3>
+                            <ul class="stakeholder-list">
+                                <li>متابعة الأبناء في كافة الحلقات</li>
+                                <li>تقارير التقدم والإنجاز</li>
+                                <li>طلبات النقل والإضافة</li>
+                                <li>التواصل مع المعلم والمشرف</li>
+                            </ul>
+                        </div>
+                        <div class="stakeholder-card">
+                            <div class="stakeholder-icon">🤝</div>
+                            <h3>الداعم</h3>
+                            <ul class="stakeholder-list">
+                                <li>متابعة الحلقات المدعومة</li>
+                                <li>متابعة الدعم المصروف والمتبقي</li>
+                                <li>التواصل مع إدارة الفرع</li>
+                                <li>الموافقة على طلبات الحوافز</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Smart Audio Recitation -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h2 class="slide-title">التسميع الصوتي الذكي</h2>
+                    <div class="audio-content">
+                        <div class="audio-header">
+                            <h3>تقنية متقدمة لتحليل التلاوة</h3>
+                            <p>ذكاء اصطناعي لرصد الأخطاء وتحسين الأداء</p>
+                        </div>
+                        <div class="audio-features">
+                            <div class="audio-main-feature">
+                                <div class="feature-visual">
+                                    <div class="sound-wave">
+                                        <div class="wave-bar"></div>
+                                        <div class="wave-bar"></div>
+                                        <div class="wave-bar"></div>
+                                        <div class="wave-bar"></div>
+                                        <div class="wave-bar"></div>
+                                        <div class="wave-bar"></div>
+                                        <div class="wave-bar"></div>
+                                    </div>
+                                    <div class="mic-icon">🎤</div>
+                                </div>
+                                <div class="feature-description">
+                                    <h4>تسجيل وتحليل تلقائي</h4>
+                                    <p>رصد الأخطاء في التجويد والنطق مع تقييم دقيق لجودة التلاوة</p>
+                                </div>
+                            </div>
+                            <div class="audio-capabilities">
+                                <div class="capability-item">
+                                    <div class="capability-icon">📊</div>
+                                    <div class="capability-text">
+                                        <h5>تحليل شامل</h5>
+                                        <p>حساب عدد الأخطاء والآيات والكلمات ووقت الجلسة</p>
+                                    </div>
+                                </div>
+                                <div class="capability-item">
+                                    <div class="capability-icon">🔍</div>
+                                    <div class="capability-text">
+                                        <h5>رصد الأخطاء المتكررة</h5>
+                                        <p>تمييز الأنماط الشائعة وتقديم توصيات محددة</p>
+                                    </div>
+                                </div>
+                                <div class="capability-item">
+                                    <div class="capability-icon">🎯</div>
+                                    <div class="capability-text">
+                                        <h5>مقارنة مرجعية</h5>
+                                        <p>مطابقة التلاوة مع قراءات معتمدة ومعايير التجويد</p>
+                                    </div>
+                                </div>
+                                <div class="capability-item">
+                                    <div class="capability-icon">📈</div>
+                                    <div class="capability-text">
+                                        <h5>تقييم الإتقان</h5>
+                                        <p>نسبة دقيقة لمستوى الحفظ وجودة الأداء</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="audio-benefits">
+                            <div class="benefit-metric">
+                                <span class="metric-number">98%</span>
+                                <span class="metric-label">دقة في رصد الأخطاء</span>
+                            </div>
+                            <div class="benefit-metric">
+                                <span class="metric-number">75%</span>
+                                <span class="metric-label">توفير في وقت التصحيح</span>
+                            </div>
+                            <div class="benefit-metric">
+                                <span class="metric-number">360°</span>
+                                <span class="metric-label">تحليل شامل للأداء</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Enhanced AI Features -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h2 class="slide-title">مجالات الذكاء الاصطناعي المتقدمة</h2>
+                    <div class="ai-enhanced-features">
+                        <div class="ai-enhanced-header">
+                            <h3>ذكاء اصطناعي شامل ومتطور</h3>
+                            <p>تقنيات متقدمة للتخصيص والتنبؤ والتحليل</p>
+                        </div>
+                        <div class="ai-categories-grid">
+                            <div class="ai-category enhanced">
+                                <div class="ai-icon">🧠</div>
+                                <h3>التخصيص المنهجي الذكي</h3>
+                                <div class="ai-features-enhanced">
+                                    <span class="ai-feature">تقييم أولي لقدرات الطالب</span>
+                                    <span class="ai-feature">تخصيص المنهج بناءً على التقييم</span>
+                                    <span class="ai-feature">تعديل ديناميكي أثناء التعلم</span>
+                                    <span class="ai-feature">مسارات متعددة للطلاب المختلفين</span>
+                                    <span class="ai-feature">خوارزميات تعلم آلي للتحسين</span>
+                                </div>
+                            </div>
+                            <div class="ai-category enhanced">
+                                <div class="ai-icon">🎯</div>
+                                <h3>التقييم والتحليل المتقدم</h3>
+                                <div class="ai-features-enhanced">
+                                    <span class="ai-feature">التقييم الذكي للطلاب</span>
+                                    <span class="ai-feature">تحليل جودة الحفظ تلقائياً</span>
+                                    <span class="ai-feature">رصد الأخطاء المتكررة والشائعة</span>
+                                    <span class="ai-feature">المساعد الذكي للمراجعة</span>
+                                    <span class="ai-feature">اقتراح خطط تحسين مخصصة</span>
+                                </div>
+                            </div>
+                            <div class="ai-category enhanced">
+                                <div class="ai-icon">📈</div>
+                                <h3>التنبؤ والتحليل المالي</h3>
+                                <div class="ai-features-enhanced">
+                                    <span class="ai-feature">التنبؤ بالإيرادات والمصروفات</span>
+                                    <span class="ai-feature">كشف الشذوذ المالي تلقائياً</span>
+                                    <span class="ai-feature">تحليل التدفقات النقدية</span>
+                                    <span class="ai-feature">اقتراح خطط التوفير والترشيد</span>
+                                    <span class="ai-feature">التحقق من صحة الفواتير</span>
+                                </div>
+                            </div>
+                            <div class="ai-category enhanced">
+                                <div class="ai-icon">⚙️</div>
+                                <h3>الأتمتة الذكية الشاملة</h3>
+                                <div class="ai-features-enhanced">
+                                    <span class="ai-feature">توزيع الموارد الأمثل</span>
+                                    <span class="ai-feature">أتمتة المهام الإدارية</span>
+                                    <span class="ai-feature">نظام التنبيهات الاستباقية</span>
+                                    <span class="ai-feature">توليد التقارير بلغة طبيعية</span>
+                                    <span class="ai-feature">تصنيف وترتيب أولويات المهام</span>
+                                </div>
+                            </div>
+                            <div class="ai-category enhanced">
+                                <div class="ai-icon">🎤</div>
+                                <h3>تحليل الصوت المتطور</h3>
+                                <div class="ai-features-enhanced">
+                                    <span class="ai-feature">التسميع الصوتي الذكي</span>
+                                    <span class="ai-feature">تقييم جودة التجويد آلياً</span>
+                                    <span class="ai-feature">مقارنة مع قراءات مرجعية</span>
+                                    <span class="ai-feature">المساعد الصوتي التفاعلي</span>
+                                    <span class="ai-feature">إدخال البيانات صوتياً</span>
+                                </div>
+                            </div>
+                            <div class="ai-category enhanced">
+                                <div class="ai-icon">�</div>
+                                <h3>التحليل والتنبؤ التعليمي</h3>
+                                <div class="ai-features-enhanced">
+                                    <span class="ai-feature">التنبؤ بمعدلات الإتمام</span>
+                                    <span class="ai-feature">رصد أنماط التسرب والأسباب</span>
+                                    <span class="ai-feature">تحليل فعالية المعلمين</span>
+                                    <span class="ai-feature">تحديد أفضل الممارسات</span>
+                                    <span class="ai-feature">تحليل الاتجاهات الموسمية</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Smart Recommendations -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content">
+                    <h2 class="slide-title">التوصيات الذكية</h2>
+                    <div class="recommendations">
+                        <div class="recommendation-category">
+                            <h3>👨‍🏫 للمعلمين</h3>
+                            <div class="recommendation-examples">
+                                <div class="recommendation-card">
+                                    <div class="recommendation-icon">📊</div>
+                                    <p>"لاحظنا أن 70% من طلابك يخطئون في أحكام المد، نوصي بتخصيص 15 دقيقة من الحصة القادمة لمراجعة هذا الموضوع"</p>
+                                </div>
+                                <div class="recommendation-card">
+                                    <div class="recommendation-icon">⭐</div>
+                                    <p>"الطالب أحمد يتقدم بسرعة في الحفظ، يُنصح برفع المقدار اليومي له من نصف صفحة إلى صفحة كاملة"</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recommendation-category">
+                            <h3>👨‍🎓 للطلاب</h3>
+                            <div class="recommendation-examples">
+                                <div class="recommendation-card">
+                                    <div class="recommendation-icon">🔄</div>
+                                    <p>"حان وقت مراجعة سورة الملك، آخر مراجعة كانت قبل 15 يوماً"</p>
+                                </div>
+                                <div class="recommendation-card">
+                                    <div class="recommendation-icon">🎯</div>
+                                    <p>"بوتيرتك الحالية، ستختم حفظ جزء تبارك خلال 45 يوماً"</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recommendation-category">
+                            <h3>👨‍👩‍👧‍👦 لأولياء الأمور</h3>
+                            <div class="recommendation-examples">
+                                <div class="recommendation-card">
+                                    <div class="recommendation-icon">📈</div>
+                                    <p>"ابنك أحمد متفوق في الحفظ لكن يحتاج تشجيعاً في التجويد"</p>
+                                </div>
+                                <div class="recommendation-card">
+                                    <div class="recommendation-icon">🎧</div>
+                                    <p>"الاستماع لتلاوة ابنك يومياً لمدة 10 دقائق سيحسن أداءه بنسبة 40%"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 13: Automation & Messaging -->
+            <div class="slide" data-slide="13">
+                <div class="slide-content">
+                    <h2 class="slide-title">الأتمتة والرسائل الذكية</h2>
+                    <div class="automation-content">
+                        <div class="automation-header">
+                            <h3>تواصل تلقائي ومتابعة ذكية</h3>
+                            <p>نظام شامل للرسائل والإشعارات والحضور</p>
+                        </div>
+                        <div class="automation-features">
+                            <div class="automation-section">
+                                <div class="section-icon">📱</div>
+                                <h4>رسائل واتساب تلقائية</h4>
+                                <div class="automation-details">
+                                    <span>تخصيص رقم لكل مسجد أو مدرسة</span>
+                                    <span>رسائل كلمة المرور عند التسجيل</span>
+                                    <span>تقارير حضور وغياب تلقائية</span>
+                                    <span>تحديثات فورية لأولياء الأمور</span>
+                                </div>
+                            </div>
+                            <div class="automation-section">
+                                <div class="section-icon">📍</div>
+                                <h4>الحضور الجغرافي</h4>
+                                <div class="automation-details">
+                                    <span>تسجيل حضور حسب الموقع</span>
+                                    <span>تأكيد تواجد المعلمين والطلاب</span>
+                                    <span>منع التلاعب في الحضور</span>
+                                    <span>تقارير دقيقة بالمواقع</span>
+                                </div>
+                            </div>
+                            <div class="automation-section">
+                                <div class="section-icon">⚙️</div>
+                                <h4>التكليفات الذكية</h4>
+                                <div class="automation-details">
+                                    <span>عرض الطلاب في أوقات محددة</span>
+                                    <span>جدولة تلقائية للمهام</span>
+                                    <span>تنبيهات استباقية للمعلمين</span>
+                                    <span>توزيع الأحمال بذكاء</span>
+                                </div>
+                            </div>
+                            <div class="automation-section">
+                                <div class="section-icon">🔄</div>
+                                <h4>متابعة الرسائل</h4>
+                                <div class="automation-details">
+                                    <span>تتبع حالة الرسائل المرسلة</span>
+                                    <span>تأكيد وصول وقراءة الرسائل</span>
+                                    <span>إعادة إرسال تلقائية عند الحاجة</span>
+                                    <span>تقارير شاملة للتواصل</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="automation-benefits">
+                            <div class="benefit-stat">
+                                <span class="stat-icon">⚡</span>
+                                <span class="stat-value">85%</span>
+                                <span class="stat-desc">توفير في الوقت الإداري</span>
+                            </div>
+                            <div class="benefit-stat">
+                                <span class="stat-icon">📈</span>
+                                <span class="stat-value">95%</span>
+                                <span class="stat-desc">معدل وصول الرسائل</span>
+                            </div>
+                            <div class="benefit-stat">
+                                <span class="stat-icon">🎯</span>
+                                <span class="stat-value">100%</span>
+                                <span class="stat-desc">دقة الحضور الجغرافي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Technical Features & Conclusion -->
+            <div class="slide" data-slide="14">
+                <div class="slide-content">
+                    <h2 class="slide-title">الميزات التقنية والخلاصة</h2>
+                    <div class="technical-features">
+                        <div class="tech-grid">
+                            <div class="tech-feature">
+                                <div class="tech-icon">📱</div>
+                                <h4>رسائل تلقائية</h4>
+                                <p>واتساب ونصية مع تخصيص أرقام</p>
+                            </div>
+                            <div class="tech-feature">
+                                <div class="tech-icon">📍</div>
+                                <h4>الحضور الجغرافي</h4>
+                                <p>دعم الحضور حسب الموقع</p>
+                            </div>
+                            <div class="tech-feature">
+                                <div class="tech-icon">⚡</div>
+                                <h4>تقارير لحظية</h4>
+                                <p>بيانات مباشرة بدون تحديث</p>
+                            </div>
+                            <div class="tech-feature">
+                                <div class="tech-icon">📄</div>
+                                <h4>تقارير متقدمة</h4>
+                                <p>PDF وإكسل وشهادات تلقائية</p>
+                            </div>
+                            <div class="tech-feature">
+                                <div class="tech-icon">🔐</div>
+                                <h4>أدوار وصلاحيات</h4>
+                                <p>نظام أمان متقدم</p>
+                            </div>
+                            <div class="tech-feature">
+                                <div class="tech-icon">📱</div>
+                                <h4>متجاوب</h4>
+                                <p>جميع أحجام الشاشات</p>
+                            </div>
+                        </div>
+                        <div class="conclusion">
+                            <h3>🚀 ابدأ رحلتك معنا</h3>
+                            <p>منصة غرب - الحل الشامل والذكي لإدارة حلقات القرآن الكريم</p>
+                            <div class="cta-buttons">
+                                <button class="btn btn--primary">تواصل معنا</button>
+                                <button class="btn btn--outline">اطلب عرضاً تجريبياً</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn prev-btn" id="prevBtn">← السابق</button>
+            <div class="slide-dots" id="slideDots"></div>
+            <button class="nav-btn next-btn" id="nextBtn">التالي →</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
